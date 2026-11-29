@@ -1,52 +1,81 @@
 # Hi there, I'm Srijan Srivastava 👋
 
-### Full-Stack Developer & Software Engineer 💻
-I build responsive, high-performance web applications, scalable API backends, and smart automation systems.
+### Python Backend & Application Security Engineer
+
+B.Tech Computer Science & Engineering undergraduate at **Babu Banarasi Das University** (Lucknow, India) focused on **Python backend engineering**, **application security**, and **network anomaly detection**. I build production-hardened FastAPI microservices, automated web security auditors, and low-level packet analysis pipelines.
+
+- 🛡️ **Technical Lead / Core Member** at **College Coding & Cyber Club — BBDU** *(Core Java, DSA, Linux CLI & internal CTF contests)*
+- 🏆 **Smart India Hackathon (SIH 2026)** — Shortlisted Team Member *(Internal SIH Hackathon, IEEE Student Branch, BBDU)*
+- 🧪 **Hands-on Security:** **Top 8% worldwide** on TryHackMe · **20+ labs** solved on PortSwigger Web Security Academy · Tata & JPMorgan Chase Cybersecurity Analyst Simulations (Forage)
+- 💻 **Problem Solving:** **250+ DSA problems** solved on [LeetCode](https://leetcode.com/u/srijansrivastava_26/) *(50+ Days Streak Badge)*
 
 ---
 
-## 🛠️ Technical Stack & Badges
+## 🛠️ Technical Stack
 
 ### Languages
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
 
-### Frameworks & Tools
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+### Backend, Infrastructure & Testing
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+
+### Security & Networking
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+
+> **Additional Libraries & Protocols:** `Scapy`, `httpx` / `Requests`, `BeautifulSoup`, `Nmap`, `Alembic`, `OAuth 2.0`, `TCP/IP`, `REST APIs`
+
+---
+
+## 🔐 Featured Security & Backend Projects
+
+* 🔐 **[secure-auth-service](https://github.com/srijansrivastava1234/secure-auth-service)** — *Secure RESTful Identity & RBAC Microservice*
+  `Python` · `FastAPI` · `PostgreSQL 15` · `Redis 7` · `Alembic` · `PyJWT` · `Docker`
+  Production-hardened authentication service featuring stateless HS256 JWT authorization (`jti` claims), `bcrypt` password hashing, opaque 64-byte rotating refresh tokens (`SHA-256` persistence with reuse breach containment), fail-closed Redis `jti` revocation on `/logout`, SlowAPI rate limiting, and granular RBAC (`ADMIN`, `AUDITOR`, `USER`) verified with `pytest` and GitHub Actions CI against live PostgreSQL.
+
+* 🛡️ **[vuln-scanner-cli](https://github.com/srijansrivastava1234/vuln-scanner-cli)** — *Automated Web Security Header & Endpoint Audit Engine*
+  `Python` · `httpx` · `asyncio` · `BeautifulSoup` · `cryptography` · `Streamlit` · `Rich` · `pytest`
+  Automated web security auditor combining a two-stage TLS/SSL X.509 probe, directive-level HTTP security header checks (`HSTS`, `CSP`, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`), raw `Set-Cookie` flag auditing, a bounded async endpoint crawler with Canary soft-404 filtering, FIRST CVSS v3.1 base severity scoring, CI/CD `--fail-grade` / `--json` gating, and a Streamlit telemetry dashboard.
+
+* 📡 **[packet-sniffer-detector](https://github.com/srijansrivastava1234/packet-sniffer-detector)** — *Real-Time Network Packet Sniffer & Anomaly Detector*
+  `Python` · `Scapy` · `SQLite (WAL)` · `Rich` · `pytest`
+  Decoupled producer-consumer packet capture and intrusion detection pipeline (`queue.Queue(maxsize=10000)`) decoding Ethernet, ARP, IPv4, TCP, UDP, and ICMP frames, with calibrated heuristics for ARP poisoning, TCP SYN floods (`< 10%` ACK completion ratio), and TCP port scans (`> 25` unique ports in 5s), batched SQLite WAL forensic alert logging with hex dumps, and offline PCAP replay + live capture CLI.
+
+### Other Public Repositories
+* 🤖 **[AI-RESUME-ANALYSER](https://github.com/srijansrivastava1234/AI-RESUME-ANALYSER)** — ATS scoring compiler and resume auditing dashboard using FastAPI, React 19, and the Gemini API.
+* 🏏 **[-ipl-auction-software](https://github.com/srijansrivastava1234/-ipl-auction-software)** — Real-time IPL player auction platform built with Spring Boot 3.x & MySQL featuring pessimistic locking, JWT, and RBAC.
 
 ---
 
 ## ⚡ GitHub Analytics
 
 <p align="left">
-  <img src="./profile/stats.svg" alt="Srijan's Stats" width="400" />
-  <img src="./profile/streak.svg" alt="Srijan's Streak" width="400" />
+  <img src="./profile/stats.svg" alt="Srijan's GitHub Stats" height="175" />
+  <img src="./profile/top-langs.svg" alt="Srijan's Top Languages" height="175" />
 </p>
-
-### 📈 Contribution Activity Graph
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=srijansrivastava1234&theme=react-dark&hide_border=true&area=true" alt="Srijan's Contribution Graph" width="100%" />
+<p align="left">
+  <img src="./profile/streak.svg" alt="Srijan's GitHub Streak" width="495" />
 </p>
-
----
-
-## 📂 Featured Projects
-
-* 🤖 **[AI-RESUME-ANALYSER](https://github.com/srijansrivastava1234/AI-RESUME-ANALYSER)**: Modern ATS resume scanner and dashboard using React 19, FastAPI, and Google Gemini AI.
-* 🏏 **[ipl-auction-software](https://github.com/srijansrivastava1234/ipl-auction-software)**: High-concurrency live bidding engine and real-time dashboard built on Spring Boot & React.
-* 🎮 **[devilish-devil](https://github.com/srijansrivastava1234/devilish-devil)**: A responsive 2D platformer physics engine implemented using TypeScript.
 
 ---
 
 ## 📬 Connect with Me
 
 * 💼 **LinkedIn:** [Srijan Srivastava](https://www.linkedin.com/in/srijan-srivastava-320980338/)
-* ✉️ **Email:** srivastavasrijan258@gmail.com
+* 💻 **LeetCode:** [srijansrivastava_26](https://leetcode.com/u/srijansrivastava_26/)
+* ✉️ **Email:** [srivastavasrijan258@gmail.com](mailto:srivastavasrijan258@gmail.com)
