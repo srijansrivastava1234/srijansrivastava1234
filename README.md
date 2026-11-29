@@ -6,7 +6,7 @@ B.Tech Computer Science & Engineering undergraduate at **Babu Banarasi Das Unive
 
 - 🛡️ **Technical Lead / Core Member** at **College Coding & Cyber Club — BBDU** *(Core Java, DSA, Linux CLI & internal CTF contests)*
 - 🏆 **Smart India Hackathon (SIH 2026)** — Shortlisted Team Member *(Internal SIH Hackathon, IEEE Student Branch, BBDU)*
-- 🧪 **Hands-on Security:** **Top 8% worldwide** on TryHackMe · **20+ labs** solved on PortSwigger Web Security Academy · Tata & JPMorgan Chase Cybersecurity Analyst Simulations (Forage)
+- 📜 **Simulations & Training:** Tata & JPMorgan Chase Cybersecurity Analyst Simulations (Forage)
 - 💻 **Problem Solving:** **250+ DSA problems** solved on [LeetCode](https://leetcode.com/u/srijansrivastava_26/) *(50+ Days Streak Badge)*
 
 ---
