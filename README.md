@@ -65,8 +65,8 @@ B.Tech Computer Science & Engineering undergraduate at **Babu Banarasi Das Unive
 ## ⚡ GitHub Analytics
 
 <p align="left">
-  <img src="./profile/stats.svg" alt="Srijan's GitHub Stats" height="175" />
-  <img src="./profile/top-langs.svg" alt="Srijan's Top Languages" height="175" />
+  <img src="./profile/stats.svg" alt="Srijan's GitHub Stats" height="155" />
+  <img src="./profile/top-langs.svg" alt="Srijan's Top Languages" height="155" />
 </p>
 <p align="left">
   <img src="./profile/streak.svg" alt="Srijan's GitHub Streak" width="495" />
